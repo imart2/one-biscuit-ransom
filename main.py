@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "Sorry I'm late: my toddler hid both my shoes, then charged me "
-    "one biscuit to reveal only the left one."
+    "Sorry I'm late \u2014 my 9-year-old forged my signature so well "
+    "the school put me on the parents' committee, and tonight I chair "
+    "my first meeting."
 )
 
 

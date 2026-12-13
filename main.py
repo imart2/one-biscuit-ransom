@@ -9,6 +9,8 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: one line of 1-200 characters.
+    assert 1 <= len(LINE) <= 200 and "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")
